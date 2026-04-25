@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# 🌊 Flood Mapper
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An advanced geospatial dashboard for real-time flood monitoring, risk analysis, and disaster prevention. This platform leverages remote sensing data (USGS/Copernicus), NDWI (Normalized Difference Water Index), and Digital Elevation Models (DEM) to provide actionable insights for disaster management.
 
-## Available Scripts
+![Project Preview](https://img.shields.io/badge/Status-Active-brightgreen)
+![Tech Stack](https://img.shields.io/badge/Stack-React%20%7C%20Django%20%7C%20Postgres-blue)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Real-time Dashboard:** Monitor active flood events across multiple basins with high-fidelity status indicators.
+- **Geospatial Mapping:** Interactive map visualization using Leaflet.js to pinpoint affected zones.
+- **Risk Analysis:** Automated NDWI & DEM score calculations to assess flood severity and elevation risks.
+- **Early Warnings:** Integrated notification system for upcoming potential threats.
+- **Data Integration:** Seamlessly aggregates data from **Copernicus** and **USGS** satellites.
+- **Comprehensive Reporting:** Exportable reports for zone-specific flood history and damage assessments.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Technology Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Frontend
+- **Framework:** React 19 (Hooks & Router)
+- **Styling:** Tailwind CSS (Modern Glassmorphism Design)
+- **Icons:** Lucide React
+- **Mapping:** React Leaflet / Leaflet.js
+- **Charts:** Recharts for geospatial data visualization
 
-### `npm run build`
+### Backend
+- **Framework:** Django 6.0
+- **API:** Django REST Framework (DRF)
+- **Database:** PostgreSQL (with PostGIS support)
+- **CORS:** Cross-Origin Resource Sharing enabled for seamless dev integration
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ⚙️ Installation & Setup
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1. Prerequisites
+- **Node.js** (v18+)
+- **Python** (v3.11+)
+- **PostgreSQL** (PostGIS extension recommended)
 
-### `npm run eject`
+### 2. Backend Setup
+```bash
+# Navigate to backend directory
+cd backend
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# Create and activate virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Install dependencies
+pip install -r requirements.txt
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Configure Database in core/settings.py
+# Update the DATABASES setting with your local credentials
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Run migrations
+python manage.py migrate
 
-## Learn More
+# Start backend server
+python manage.py runserver
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 3. Frontend Setup
+```bash
+# Navigate to project root
+cd ..
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# Install dependencies
+npm install
 
-### Code Splitting
+# Start frontend application
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 📂 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```text
+flood-mapper/
+├── backend/            # Django Application
+│   ├── core/           # Project configuration
+│   ├── map_api/        # Core API logic & models
+│   └── manage.py
+├── src/                # React Source Files
+│   ├── components/     # UI Components
+│   ├── pages/          # Dashboard Pages
+│   └── App.js          # Routing & Layout
+├── public/             # Static Assets
+└── package.json
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📊 Data Models
 
-### Advanced Configuration
+The core data model `FloodEvent` tracks the following attributes:
+- **Zone ID:** Unique identifier for geographic areas.
+- **NDWI Score:** Index value for water detection.
+- **Elevation:** Ground height relative to sea level.
+- **Severity Status:** Categorized risk levels (Critical, Warning, Stable).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Contributions are welcome! Please feel free to submit a Pull Request or open an issue for any bugs or feature requests.
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+*Developed for Geospatial Analysts and Disaster Relief Teams.*
