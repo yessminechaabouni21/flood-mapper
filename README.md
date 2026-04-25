@@ -7,7 +7,7 @@ An advanced geospatial dashboard for real-time flood monitoring, risk analysis, 
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Real-time Dashboard:** Monitor active flood events across multiple basins with high-fidelity status indicators.
 - **Geospatial Mapping:** Interactive map visualization using Leaflet.js to pinpoint affected zones.
@@ -18,7 +18,7 @@ An advanced geospatial dashboard for real-time flood monitoring, risk analysis, 
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Frontend
 - **Framework:** React 19 (Hooks & Router)
@@ -35,7 +35,7 @@ An advanced geospatial dashboard for real-time flood monitoring, risk analysis, 
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Prerequisites
 - **Node.js** (v18+)
@@ -78,7 +78,7 @@ npm start
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 flood-mapper/
@@ -96,7 +96,7 @@ flood-mapper/
 
 ---
 
-## 📊 Data Models
+##  Data Models
 
 The core data model `FloodEvent` tracks the following attributes:
 - **Zone ID:** Unique identifier for geographic areas.
@@ -106,9 +106,8 @@ The core data model `FloodEvent` tracks the following attributes:
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request or open an issue for any bugs or feature requests.
+##  Contributing
+This work is done by Firas Hamdi,Yessmine Chaabouni,zeyneb BenRjab
 
 ---
 
